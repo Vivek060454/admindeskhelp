@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "940549938998",
+    "project_id": "helpdesk-56dc6",
+    "storage_bucket": "helpdesk-56dc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940549938998:android:02c3ffe932d73a3d51dd97",
+        "android_client_info": {
+          "package_name": "com.example.adminhelpdesk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANKtp7FBvyw5vPXJtpIARfjr-mSnenr2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940549938998:android:9606ed630d006e3651dd97",
+        "android_client_info": {
+          "package_name": "com.example.helpesk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANKtp7FBvyw5vPXJtpIARfjr-mSnenr2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
